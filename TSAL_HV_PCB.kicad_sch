@@ -267,36 +267,37 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "74xGxx:SN74LVC1G14DBV"
+		(symbol "2026-12-01_19-18-27:SN74LVC1G14DBVR"
+			(pin_names
+				(offset 0.254)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 0 3.81 0)
+				(at 27.94 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.524 1.524)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "SN74LVC1G14DBV"
-				(at 0 -3.81 0)
+			(property "Value" "SN74LVC1G14DBVR"
+				(at 27.94 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.524 1.524)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-				(at 0 -6.35 0)
+			(property "Footprint" "DBV5"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -305,22 +306,21 @@
 						(size 1.27 1.27)
 						(italic yes)
 					)
-					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g14.pdf"
-				(at 0 -8.89 0)
+			(property "Datasheet" "https://www.ti.com/lit/gpn/sn74lvc1g14"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
+						(italic yes)
 					)
-					(justify left)
 				)
 			)
-			(property "Description" "Single Schmitt NOT Gate, Low-Voltage CMOS, SOT-23"
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -331,7 +331,17 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Single Gate NOT Schmitt LVC CMOS"
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SN74LVC1G14DBVR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -342,7 +352,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT*23*"
+			(property "ki_fp_filters" "DBV5 DBV5-M DBV5-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -353,27 +363,13 @@
 					)
 				)
 			)
-			(symbol "SN74LVC1G14DBV_0_1"
+			(symbol "SN74LVC1G14DBVR_0_1"
 				(polyline
 					(pts
-						(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
+						(xy 7.62 5.08) (xy 7.62 -10.16)
 					)
 					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "SN74LVC1G14DBV_1_1"
-				(polyline
-					(pts
-						(xy -3.81 -1.27) (xy -1.27 -1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
+						(width 0.127)
 						(type default)
 					)
 					(fill
@@ -382,20 +378,43 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -1.27) (xy -2.54 1.27) (xy 0 1.27)
+						(xy 7.62 -10.16) (xy 48.26 -10.16)
 					)
 					(stroke
-						(width 0.254)
+						(width 0.127)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(pin no_connect line
-					(at -7.62 5.08 180)
-					(length 5.08)
-					(hide yes)
+				(polyline
+					(pts
+						(xy 48.26 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.26 -10.16) (xy 48.26 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 0)
+					(length 7.62)
 					(name "NC"
 						(effects
 							(font
@@ -412,9 +431,9 @@
 					)
 				)
 				(pin input line
-					(at -15.24 0 0)
+					(at 0 -2.54 0)
 					(length 7.62)
-					(name ""
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -430,8 +449,8 @@
 					)
 				)
 				(pin power_in line
-					(at -5.08 -10.16 90)
-					(length 5.08)
+					(at 55.88 -5.08 180)
+					(length 7.62)
 					(name "GND"
 						(effects
 							(font
@@ -447,10 +466,10 @@
 						)
 					)
 				)
-				(pin output inverted
-					(at 12.7 0 180)
+				(pin output line
+					(at 55.88 -2.54 180)
 					(length 7.62)
-					(name ""
+					(name "Y"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -466,8 +485,8 @@
 					)
 				)
 				(pin power_in line
-					(at -5.08 10.16 270)
-					(length 5.08)
+					(at 55.88 0 180)
+					(length 7.62)
 					(name "VCC"
 						(effects
 							(font
@@ -3275,6 +3294,12 @@
 		(uuid "c67283e9-9bf6-45f7-b2c5-a3aa956836f7")
 	)
 	(junction
+		(at 119.38 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "010ab839-e6be-41d8-bda6-bc0021a86d6d")
+	)
+	(junction
 		(at 127 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3365,12 +3390,6 @@
 		(uuid "6ecb1e19-d4cb-452f-84ee-8e806f5af0b5")
 	)
 	(junction
-		(at 124.46 156.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "703c8bcf-934e-4617-b43a-fcbfcf3424fb")
-	)
-	(junction
 		(at 86.36 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3413,10 +3432,10 @@
 		(uuid "89fbedb8-6a55-4d31-9c40-ac92969b11b9")
 	)
 	(junction
-		(at 101.6 156.21)
+		(at 111.76 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8ab01d9a-0f81-42db-ba23-c38e7615f73d")
+		(uuid "8a1af5ea-5ca8-438f-90e0-f5b5d5d54e0a")
 	)
 	(junction
 		(at 54.61 105.41)
@@ -3461,6 +3480,12 @@
 		(uuid "b48bae81-9afa-479a-9fba-44249f32a6d2")
 	)
 	(junction
+		(at 101.6 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "baa0a34c-4c73-45f2-be55-425aebb062dd")
+	)
+	(junction
 		(at 111.76 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3497,12 +3522,6 @@
 		(uuid "e667dc0b-a1d5-40bf-b16a-1c1ab04bfdec")
 	)
 	(junction
-		(at 111.76 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ea5677b9-7ae5-469c-85fc-c37020d1db6b")
-	)
-	(junction
 		(at 217.17 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3517,6 +3536,10 @@
 	(no_connect
 		(at 26.67 30.48)
 		(uuid "30b0c388-5441-447d-8326-897ea586103c")
+	)
+	(no_connect
+		(at 114.3 116.84)
+		(uuid "6bd83384-ad8d-43d2-9fe9-edceba3a4967")
 	)
 	(no_connect
 		(at 132.08 48.26)
@@ -3588,6 +3611,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 173.99) (xy 119.38 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12723be3-1838-48b2-83dc-2cedda93ce72")
+	)
+	(wire
+		(pts
 			(xy 215.9 91.44) (xy 215.9 93.98)
 		)
 		(stroke
@@ -3605,16 +3638,6 @@
 			(type default)
 		)
 		(uuid "17b5746a-6286-485a-8d5e-697c5ab5ac55")
-	)
-	(wire
-		(pts
-			(xy 125.73 167.64) (xy 125.73 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "186f750e-a05a-44a5-aef5-d92ed3221a19")
 	)
 	(wire
 		(pts
@@ -3815,6 +3838,16 @@
 			(type default)
 		)
 		(uuid "34f0cc7a-bfdb-4570-b28c-788bf605afba")
+	)
+	(wire
+		(pts
+			(xy 119.38 181.61) (xy 119.38 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "366e422b-29c3-4a2c-8071-dac564963be2")
 	)
 	(wire
 		(pts
@@ -4048,6 +4081,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 181.61) (xy 119.38 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5925e9e9-eec9-44c0-bb0d-cf330803e98b")
+	)
+	(wire
+		(pts
 			(xy 127 58.42) (xy 132.08 58.42)
 		)
 		(stroke
@@ -4178,6 +4221,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 173.99) (xy 101.6 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f5fb022-dd2f-47f3-84c2-6bcdb1872a12")
+	)
+	(wire
+		(pts
 			(xy 195.58 149.86) (xy 195.58 138.43)
 		)
 		(stroke
@@ -4238,6 +4291,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 173.99) (xy 121.92 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ce89fcd-6527-416c-941d-60ee4c9e29fb")
+	)
+	(wire
+		(pts
 			(xy 60.96 105.41) (xy 60.96 116.84)
 		)
 		(stroke
@@ -4255,6 +4318,16 @@
 			(type default)
 		)
 		(uuid "7e4d46cc-bec3-49d6-bfca-b3f560537f2c")
+	)
+	(wire
+		(pts
+			(xy 111.76 172.72) (xy 111.76 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8216c6a2-529a-4cb5-bf68-f299515ae82e")
 	)
 	(wire
 		(pts
@@ -4298,16 +4371,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 116.84) (xy 111.76 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87d4c9df-2b41-4046-b8ac-414ff2cf6e99")
-	)
-	(wire
-		(pts
 			(xy 73.66 116.84) (xy 102.87 116.84)
 		)
 		(stroke
@@ -4318,6 +4381,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 172.72) (xy 109.22 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a3305bf-b2e9-4f59-8188-87b594f8fa41")
+	)
+	(wire
+		(pts
 			(xy 243.84 40.64) (xy 243.84 43.18)
 		)
 		(stroke
@@ -4325,6 +4398,16 @@
 			(type default)
 		)
 		(uuid "8a4ba1e5-6072-4601-9185-8e626d4f36a1")
+	)
+	(wire
+		(pts
+			(xy 48.26 179.07) (xy 48.26 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ae2784f-ca69-4607-9f20-d9054a027842")
 	)
 	(wire
 		(pts
@@ -4418,16 +4501,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 167.64) (xy 101.6 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d0cc8fb-18f1-4f4c-87ef-66e2899445f9")
-	)
-	(wire
-		(pts
 			(xy 173.99 35.56) (xy 173.99 43.18)
 		)
 		(stroke
@@ -4488,16 +4561,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 156.21) (xy 121.92 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5751dbe-c5c3-47cb-8bdf-320ef091e9cf")
-	)
-	(wire
-		(pts
 			(xy 127 40.64) (xy 132.08 40.64)
 		)
 		(stroke
@@ -4528,13 +4591,13 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 156.21) (xy 124.46 156.21)
+			(xy 114.3 172.72) (xy 114.3 173.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a8b01763-a736-4ec2-8c38-95ff333c5b8c")
+		(uuid "a8a72ffe-9b86-4826-9e6a-424e32430dd6")
 	)
 	(wire
 		(pts
@@ -4615,6 +4678,16 @@
 			(type default)
 		)
 		(uuid "b75efd88-5c95-4ca7-bd1b-fb48e7e777a1")
+	)
+	(wire
+		(pts
+			(xy 111.76 187.96) (xy 125.73 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7e1b847-ec4b-4bc3-9cfa-50fb3ba11911")
 	)
 	(wire
 		(pts
@@ -4988,16 +5061,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 167.64) (xy 101.6 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f78ea9f3-1433-4921-b3ec-8f80922b00cc")
-	)
-	(wire
-		(pts
 			(xy 132.08 49.53) (xy 132.08 50.8)
 		)
 		(stroke
@@ -5038,13 +5101,23 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 156.21) (xy 99.06 156.21)
+			(xy 101.6 173.99) (xy 101.6 181.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fb27fed0-cc7a-420b-b132-457817bfecc2")
+		(uuid "fd96420b-1538-4744-9956-79e3db46d8bc")
+	)
+	(wire
+		(pts
+			(xy 101.6 173.99) (xy 100.33 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe2bf290-5f31-4883-9815-d5660e6520cd")
 	)
 	(global_label "ABOVE_HV_LIMIT"
 		(shape input)
@@ -5163,6 +5236,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "HV-"
+		(shape input)
+		(at 100.33 173.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "40831406-592e-4f78-842b-032588f23fec")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 94.8369 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -5382,30 +5479,6 @@
 			)
 		)
 	)
-	(global_label "BELOW_HV_LIMIT"
-		(shape input)
-		(at 111.76 173.99 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "a23ae959-2cc7-4d56-a2fe-295cc8f26290")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.76 188.3403 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "ABOVE_HV_LV_OUTPUT"
 		(shape input)
 		(at 243.84 91.44 0)
@@ -5430,30 +5503,6 @@
 			)
 		)
 	)
-	(global_label "HV-"
-		(shape input)
-		(at 99.06 156.21 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "b0f08761-43da-4cba-8f84-f1c87eaec042")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.5669 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "HV+"
 		(shape input)
 		(at 26.67 33.02 0)
@@ -5467,6 +5516,30 @@
 		(uuid "c022fbf3-d75a-447a-9459-f376be35d8f2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 32.1631 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "BELOW_HV_LIMIT"
+		(shape input)
+		(at 125.73 187.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "c3a27ad2-28c8-4eb0-b474-963981ffdf3b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 140.0803 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5925,97 +5998,6 @@
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
 					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:SN74LVC1G14DBV")
-		(at 111.76 161.29 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "11b09a4d-baa5-4965-ba0b-50310273a24c")
-		(property "Reference" "U6"
-			(at 114.808 147.32 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SN74LVC1G14DBV"
-			(at 120.65 150.368 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 105.41 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g14.pdf"
-			(at 102.87 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Single Schmitt NOT Gate, Low-Voltage CMOS, SOT-23"
-			(at 111.76 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4e43261e-10bd-48d5-9c60-ee56471500e6")
-		)
-		(pin "4"
-			(uuid "46b38ea9-b100-44c7-a051-5b378784265c")
-		)
-		(pin "3"
-			(uuid "5ccf6d4f-4541-480f-aba9-b44245b03215")
-		)
-		(pin "5"
-			(uuid "22be5943-dca5-4afc-8280-e4872c3a7c28")
-		)
-		(pin "1"
-			(uuid "9518f38b-a5c8-4175-ac8d-f3da76714ab4")
-		)
-		(instances
-			(project "TSAL_HV_PCB"
-				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -8736,6 +8718,99 @@
 		)
 	)
 	(symbol
+		(lib_id "2026-12-01_19-18-27:SN74LVC1G14DBVR")
+		(at 114.3 116.84 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92ae181a-eee6-4b8e-b86c-00c037b06a24")
+		(property "Reference" "U1"
+			(at 120.65 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74LVC1G14DBVR"
+			(at 120.65 146.0499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DBV5"
+			(at 114.3 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/sn74lvc1g14"
+			(at 114.3 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e0b47c99-2193-4f4f-a4b1-1fb42b15209e")
+		)
+		(pin "1"
+			(uuid "35c8146e-f097-470c-83e1-e0b1eeb810e4")
+		)
+		(pin "3"
+			(uuid "27b6cba2-e9a1-45c4-b4d1-e94bd72a0f91")
+		)
+		(pin "4"
+			(uuid "b6ed8122-d120-4530-8393-9ee8b3eecc73")
+		)
+		(pin "5"
+			(uuid "014e8639-ca12-4f59-9670-b857475ca94a")
+		)
+		(instances
+			(project "TSAL_HV_PCB"
+				(path "/18409c5c-6e39-4d11-b816-194be8664954"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 243.84 54.61 0)
 		(unit 1)
@@ -8808,6 +8883,84 @@
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
 					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 121.92 173.99 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "96e100f1-ecdd-43fb-bd3c-d7a4fab83e79")
+		(property "Reference" "#PWR023"
+			(at 118.11 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 127 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 121.92 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a9eb0f49-3a0b-4701-bd22-f645c98f8382")
+		)
+		(instances
+			(project "TSAL_HV_PCB"
+				(path "/18409c5c-6e39-4d11-b816-194be8664954"
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -10334,6 +10487,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 105.41 181.61 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dcabdb51-8c1e-4445-8bad-15240677f0f3")
+		(property "Reference" "C13"
+			(at 103.378 187.706 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100 nF"
+			(at 102.616 185.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 182.5752 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 105.41 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64a9d24c-c7de-4445-86cc-ae49fbe942ec")
+		)
+		(pin "2"
+			(uuid "dd7b8b60-72d4-4196-bb06-3a4324323b42")
+		)
+		(instances
+			(project "TSAL_HV_PCB"
+				(path "/18409c5c-6e39-4d11-b816-194be8664954"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 45.72 105.41 90)
 		(unit 1)
@@ -10906,84 +11140,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 124.46 156.21 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e7825e85-c7c5-481a-847f-01cd4a4039c9")
-		(property "Reference" "#PWR03"
-			(at 120.65 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 129.54 156.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 124.46 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7d11c949-1c2c-474a-a7f8-32a71355a8bf")
-		)
-		(instances
-			(project "TSAL_HV_PCB"
-				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 198.12 87.63 180)
 		(unit 1)
@@ -11060,88 +11216,6 @@
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
 					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 121.92 167.64 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f1934c9e-1b48-4e4d-b859-6d2b1b698776")
-		(property "Reference" "C3"
-			(at 123.1901 171.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100 nF"
-			(at 120.6501 171.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 118.11 168.6052 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 121.92 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f9406e26-ea83-480f-8e75-4315f3864b87")
-		)
-		(pin "2"
-			(uuid "18f5b344-ea0f-48b8-826d-d3a73b1de376")
-		)
-		(instances
-			(project "TSAL_HV_PCB"
-				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "C3")
 					(unit 1)
 				)
 			)

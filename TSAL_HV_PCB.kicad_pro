@@ -293,16 +293,7 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [
-      [
-        "ground_pin_not_ground|1320800|431800|c9fbe314-2240-4b23-965f-423429eec074|00000000-0000-0000-0000-000000000000|/18409c5c-6e39-4d11-b816-194be8664954|/18409c5c-6e39-4d11-b816-194be8664954|",
-        ""
-      ],
-      [
-        "ground_pin_not_ground|1320800|584200|564608d5-2017-49d0-9d16-b1f0a0b8d1b6|00000000-0000-0000-0000-000000000000|/18409c5c-6e39-4d11-b816-194be8664954|/18409c5c-6e39-4d11-b816-194be8664954|",
-        ""
-      ]
-    ],
+    "erc_exclusions": [],
     "meta": {
       "version": 0
     },
@@ -803,17 +794,17 @@
     "top_level_sheets": [
       {
         "filename": "TSAL_HV_PCB.kicad_sch",
-        "name": "",
+        "name": "TSAL_HV_PCB",
         "uuid": "18409c5c-6e39-4d11-b816-194be8664954"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1-23,Q1-4,U1-6,D1-4,C1-13,R1-25,J1-2,J4",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
       "18409c5c-6e39-4d11-b816-194be8664954",
-      ""
+      "TSAL_HV_PCB"
     ]
   ],
   "text_variables": {

@@ -3100,6 +3100,262 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "yfs:TLV3012BQDBVRQ1"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 20.32 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "TLV3012BQDBVRQ1"
+				(at 20.32 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "SOT-23-6_DBV_TEX"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/gpn/tlv3012b-q1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "TLV3012BQDBVRQ1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT-23-6_DBV_TEX SOT-23-6_DBV_TEX-M SOT-23-6_DBV_TEX-L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TLV3012BQDBVRQ1_0_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -10.16) (xy 33.02 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 -10.16) (xy 33.02 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin output line
+					(at 0 0 0)
+					(length 7.62)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -2.54 0)
+					(length 7.62)
+					(name "V-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -5.08 0)
+					(length 7.62)
+					(name "IN+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -5.08 180)
+					(length 7.62)
+					(name "IN-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 40.64 -2.54 180)
+					(length 7.62)
+					(name "REF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 40.64 0 180)
+					(length 7.62)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 163.83 66.04)
@@ -3420,6 +3676,12 @@
 		(uuid "7feb246c-c6b8-46a8-b30d-90012a78d754")
 	)
 	(junction
+		(at 158.75 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82b48909-a08d-4c12-844f-a86939da2a18")
+	)
+	(junction
 		(at 22.86 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3578,6 +3840,16 @@
 			(type default)
 		)
 		(uuid "0a51f081-f3be-4d71-aed2-bd4e53c32c5f")
+	)
+	(wire
+		(pts
+			(xy 158.75 49.53) (xy 152.4 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c913cff-12c2-41c9-ac97-77ccd25b558c")
 	)
 	(wire
 		(pts
@@ -4771,7 +5043,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 49.53) (xy 152.4 49.53)
+			(xy 161.29 49.53) (xy 158.75 49.53)
 		)
 		(stroke
 			(width 0)
@@ -6699,7 +6971,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TLV3012I:SOT-23-6_DBV_TEX"
+		(property "Footprint" "yfs:SOT-23-6_DBV_TEX"
 			(at 73.66 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -7733,6 +8005,100 @@
 		)
 	)
 	(symbol
+		(lib_id "yfs:TLV3012BQDBVRQ1")
+		(at 158.75 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "62397dc2-e240-4344-8ad1-99b8a25c7803")
+		(property "Reference" "U2"
+			(at 179.07 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TLV3012BQDBVRQ1"
+			(at 179.07 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "yfs:SOT-23-6_DBV_TEX"
+			(at 158.75 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv3012b-q1"
+			(at 158.75 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 158.75 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "711d74d0-394d-4f93-acef-f72f5501761b")
+		)
+		(pin "5"
+			(uuid "88f5816b-78da-4d23-8006-d5577db4d867")
+		)
+		(pin "4"
+			(uuid "a9289876-0680-479e-a951-cc43b5c41f17")
+		)
+		(pin "3"
+			(uuid "083541f4-dbae-441b-9bd2-098c4123dc15")
+		)
+		(pin "2"
+			(uuid "706d64c7-6ed3-43d7-aeaf-5389e3244427")
+		)
+		(pin "1"
+			(uuid "8db5b4df-2564-4669-b16f-dae677436a28")
+		)
+		(instances
+			(project "TSAL_HV_PCB"
+				(path "/18409c5c-6e39-4d11-b816-194be8664954"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_FET:2N7002")
 		(at 241.3 30.48 0)
 		(unit 1)
@@ -8751,7 +9117,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SN74LVC:DBV5"
+		(property "Footprint" "yfs:DBV5"
 			(at 114.3 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9646,7 +10012,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MagIC_SMD_Wurth:U_Wurth_WPME-CDIP_SOIC-16WB"
+		(property "Footprint" "yfs:U_Wurth_WPME-CDIP_SOIC-16WB"
 			(at 67.31 44.196 0)
 			(hide yes)
 			(show_name no)

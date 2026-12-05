@@ -720,7 +720,7 @@
 		(descr "Fuse SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "fuse handsolder")
 		(property "Reference" "F1"
-			(at 0 1.5 90)
+			(at 0 2 180)
 			(layer "F.SilkS")
 			(uuid "5fa7e367-e407-4733-aed1-3569f992eb65")
 			(effects
@@ -878,7 +878,7 @@
 		(descr "Diode SMA (DO-214AC)")
 		(tags "Diode SMA (DO-214AC)")
 		(property "Reference" "D5"
-			(at -2.5 -2.5 90)
+			(at -2 -3 180)
 			(layer "F.SilkS")
 			(uuid "2a15a9d3-0a01-438a-b59a-ba8c1fa912fb")
 			(effects
@@ -1538,7 +1538,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R2"
-			(at 0 -1.829999 90)
+			(at -0.050001 2.5 180)
 			(layer "F.SilkS")
 			(uuid "8b56deae-891e-49b5-aeb0-3b903619e13e")
 			(effects
@@ -2125,7 +2125,7 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C7"
-			(at 0 -1.85 90)
+			(at -3.5 0 180)
 			(layer "F.SilkS")
 			(uuid "ddca2450-31e9-4bca-8d07-df65b0080414")
 			(effects
@@ -2282,7 +2282,7 @@
 		(at 143.6569 60.348801 90)
 		(tags "2157601004 ")
 		(property "Reference" "J2"
-			(at -4.499999 0 90)
+			(at 2.848801 0.3431 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "8eea1770-c361-46b4-9180-848c3037bed4")
@@ -2782,7 +2782,7 @@
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R8"
-			(at 0 -1.05 90)
+			(at -2.0675 0 180)
 			(layer "F.SilkS")
 			(uuid "7cf82f54-fd7a-489d-93e7-10daacd57863")
 			(effects
@@ -3433,7 +3433,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R4"
-			(at 0 -1.829999 270)
+			(at 0 2.5 0)
 			(layer "F.SilkS")
 			(uuid "518c0530-bb5a-40ae-885f-63b19a3b5ffe")
 			(effects
@@ -3804,7 +3804,7 @@
 		(descr "Diode SMA (DO-214AC)")
 		(tags "Diode SMA (DO-214AC)")
 		(property "Reference" "D6"
-			(at 4.5 0 90)
+			(at 1.5 -3 180)
 			(layer "F.SilkS")
 			(uuid "05eae9bb-1de8-4209-ab16-7360a45b3167")
 			(effects
@@ -4242,9 +4242,9 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R6"
-			(at 0 2 90)
+			(at 0 2.5 180)
 			(layer "F.SilkS")
-			(uuid "2fe05acc-5f64-475a-94f6-2a59509c500c")
+			(uuid "c4013692-3a97-4dd0-a0be-edec1fa29dc8")
 			(effects
 				(font
 					(size 1 1)
@@ -4255,7 +4255,7 @@
 		(property "Value" "750k"
 			(at 0 1.83 90)
 			(layer "F.Fab")
-			(uuid "f5d0eef2-333e-4f4d-a9e5-cb7c3f5e922e")
+			(uuid "c4fa8fe2-7885-4a39-b165-d989d2673cf3")
 			(effects
 				(font
 					(size 1 1)
@@ -4267,7 +4267,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6dc86b58-3de8-43a7-9439-3fb40e4f2022")
+			(uuid "426b8a36-b230-41cc-967b-2fbbe8cc14c5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4278,7 +4278,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "feb138a8-cd03-43fb-a6e1-e285d039bf9c")
+			(uuid "8cf2833a-bbf5-4aa5-8dbb-01cfc865162c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5754,7 +5754,7 @@
 		(descr "Diode SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "diode handsolder")
 		(property "Reference" "D1"
-			(at 0 -1.05 90)
+			(at -0.5 -2 180)
 			(layer "F.SilkS")
 			(uuid "7461254a-b119-4242-8a40-face6bea04f2")
 			(effects
@@ -5965,7 +5965,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C9"
-			(at 2.5 -0.5 180)
+			(at -2.5 0.5 180)
 			(layer "F.SilkS")
 			(uuid "409e48e7-5c0d-4a49-923b-9c5db210ce76")
 			(effects
@@ -6579,7 +6579,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C12"
-			(at 0 -1.43 90)
+			(at 2.5 0 180)
 			(layer "F.SilkS")
 			(uuid "184fe641-ff9e-48d7-a2a6-457161a5479e")
 			(effects
@@ -6736,7 +6736,7 @@
 		(at 87.549999 76.93275 -90)
 		(tags "TLV3012BQDBVRQ1 ")
 		(property "Reference" "U5"
-			(at 0 0 270)
+			(at 0 3.049999 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "babc26c0-2016-48c8-afc0-27d2dfcb8ce1")
@@ -7497,7 +7497,7 @@
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R18"
-			(at 0 -1.05 90)
+			(at 1.5 0 180)
 			(layer "F.SilkS")
 			(uuid "5be85e30-a6b7-40a5-ace4-4f3b52068f54")
 			(effects
@@ -7959,7 +7959,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C6"
-			(at 0 -1.43 90)
+			(at -2.5 0 180)
 			(layer "F.SilkS")
 			(uuid "4234de6c-a7e1-4111-8831-d012bb228d8a")
 			(effects
@@ -8269,9 +8269,9 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R1"
-			(at 0 -1.83 90)
+			(at 0 2.5 180)
 			(layer "F.SilkS")
-			(uuid "e6ea2a16-c76b-4155-b6cf-7fc45b67df79")
+			(uuid "03814673-3360-40da-8286-fcabebfa54c8")
 			(effects
 				(font
 					(size 1 1)
@@ -8282,7 +8282,7 @@
 		(property "Value" "750k"
 			(at 0 1.83 90)
 			(layer "F.Fab")
-			(uuid "922a68c5-1f60-4af0-a3d3-5ea595e0c058")
+			(uuid "67cc23d9-08d3-49f7-aa4d-0b38fd10091e")
 			(effects
 				(font
 					(size 1 1)
@@ -8294,7 +8294,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "606a49f0-fda7-4324-9dd9-a2751e46fa80")
+			(uuid "d9f3d21a-f0e2-4199-bac9-a1ec426af8bd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8305,7 +8305,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d1d0a209-7414-4b8b-8f57-0fa72cc808b4")
+			(uuid "bd1b83a4-6be4-409c-b37f-0058f0b876db")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9274,9 +9274,9 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R5"
-			(at 0 -1.83 270)
+			(at 0 2.5 0)
 			(layer "F.SilkS")
-			(uuid "75b1966e-4bd4-4b0c-9110-9b5224a5fd12")
+			(uuid "7f5e593c-8281-42ed-a6bb-21519f2abff6")
 			(effects
 				(font
 					(size 1 1)
@@ -9287,7 +9287,7 @@
 		(property "Value" "750k"
 			(at 0 1.83 270)
 			(layer "F.Fab")
-			(uuid "418851d7-3546-487a-9a46-da755506e920")
+			(uuid "ed279079-f310-4178-a22f-9004ad6f70e6")
 			(effects
 				(font
 					(size 1 1)
@@ -9299,7 +9299,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "00746776-8f5f-472c-82bb-3d4a42486f32")
+			(uuid "4a90d087-7d09-4491-8f5e-286d4e8ca1f2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9310,7 +9310,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "51d50d2d-cdbc-47be-9593-02f4dbd1624e")
+			(uuid "ada2eb23-0dd0-407e-b7fa-4dbf9c9641ee")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11048,7 +11048,7 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C8"
-			(at 0 2 90)
+			(at -3.5 0 180)
 			(layer "F.SilkS")
 			(uuid "d839a2ae-eab6-4ac5-9596-7c45a2f3b55d")
 			(effects
@@ -14271,6 +14271,18 @@
 				)
 			)
 		)
+	)
+	(barcode
+		(at 105.25 51.5 0)
+		(layer "B.SilkS")
+		(size 5.5 5.5)
+		(text "https://www.yorkformulastudent.com/")
+		(text_height 1)
+		(type qr)
+		(ecc_level L)
+		(hide yes)
+		(knockout no)
+		(uuid "9de353d0-6ebc-45f7-85ff-84a8330324ac")
 	)
 	(segment
 		(start 136.5 80.8825)

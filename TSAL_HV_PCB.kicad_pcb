@@ -1700,6 +1700,7 @@
 		(property "Reference" "H4"
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "6f90a378-bcd6-43ac-a402-8a710670f599")
 			(effects
 				(font
@@ -2935,6 +2936,7 @@
 		(property "Reference" "H2"
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5f610c81-cd68-4766-afa7-0ce6201b7fd5")
 			(effects
 				(font
@@ -5014,6 +5016,7 @@
 		(property "Reference" "H3"
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "90bd6fa0-0f29-4574-91c4-3b4b63229a79")
 			(effects
 				(font
@@ -10778,6 +10781,7 @@
 		(property "Reference" "H1"
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "628c943c-1b66-41b2-aba4-56285131ce15")
 			(effects
 				(font

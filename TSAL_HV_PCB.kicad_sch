@@ -1329,194 +1329,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_0_1"
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -2013,6 +1825,190 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Diode:BAS20"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BAS20"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 0 -4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/Ds12004.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "200V, 0.4A, High-speed Switching Diode, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BAS20_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BAS20_1_1"
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -1.27 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3176,6 +3172,320 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Transistor_FET:Si2319CDS"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Si2319CDS"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.vishay.com/docs/66709/si2319cd.pdf"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "-4.4A Id, -40V Vds, P-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "P-Channel MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Si2319CDS_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Si2319CDS_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+12V"
 			(power global)
 			(pin_numbers
@@ -3737,8 +4047,8 @@
 		(uuid "84c4a420-23ad-4f1e-8eb1-cce11ace9025")
 	)
 	(rectangle
-		(start 172.72 128.27)
-		(end 222.25 161.29)
+		(start 144.78 125.73)
+		(end 217.17 158.75)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3864,7 +4174,7 @@
 	)
 	(text "12V to 5V"
 		(exclude_from_sim no)
-		(at 186.182 130.556 0)
+		(at 158.242 128.016 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3933,6 +4243,12 @@
 		(uuid "04772646-73ea-4541-8e37-d6c851d26b5d")
 	)
 	(junction
+		(at 60.96 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08f64d56-7225-4ba1-818c-162a182232e1")
+	)
+	(junction
 		(at 227.33 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3943,12 +4259,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0c01a541-2937-4c71-8929-a54a4afe83fa")
-	)
-	(junction
-		(at 102.87 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "13d4e688-eb08-4335-bdb0-602ab3fe5edd")
 	)
 	(junction
 		(at 226.06 30.48)
@@ -3969,7 +4279,7 @@
 		(uuid "29d84731-d101-449f-9624-abfdc4953a0d")
 	)
 	(junction
-		(at 212.09 139.7)
+		(at 184.15 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3a0ecf48-a12d-4784-9974-0db80d9fbbce")
@@ -3987,7 +4297,13 @@
 		(uuid "4c955f26-3fc8-4210-b22c-0f6c3ae67ea7")
 	)
 	(junction
-		(at 189.23 139.7)
+		(at 101.6 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4eef50da-925b-498b-9221-8cdf840164d3")
+	)
+	(junction
+		(at 161.29 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51788ad6-8bea-44ea-8d2b-2f2cc4e1d743")
@@ -4009,12 +4325,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6ecb1e19-d4cb-452f-84ee-8e806f5af0b5")
-	)
-	(junction
-		(at 86.36 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7114dadb-5a74-48f9-9c6f-634182070466")
 	)
 	(junction
 		(at 173.99 43.18)
@@ -4101,7 +4411,7 @@
 		(uuid "c602c9f4-c24c-4de8-9bde-7fa3c16a50d6")
 	)
 	(junction
-		(at 180.34 139.7)
+		(at 152.4 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cfe0cae8-31f0-4269-856f-24887fbf8c4c")
@@ -4148,13 +4458,13 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 134.62) (xy 262.89 134.62)
+			(xy 187.96 133.35) (xy 187.96 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0044e535-d8b3-4997-80ec-dd57e5c3e367")
+		(uuid "00ac5fef-d47c-4b82-ad58-e09cf8a52234")
 	)
 	(wire
 		(pts
@@ -4188,7 +4498,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 49.53) (xy 161.29 49.53)
+			(xy 152.4 50.8) (xy 161.29 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4298,7 +4608,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 152.4) (xy 180.34 153.67)
+			(xy 152.4 149.86) (xy 152.4 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4395,16 +4705,6 @@
 			(type default)
 		)
 		(uuid "2471c57a-c285-4666-9c9c-edb80d368f1a")
-	)
-	(wire
-		(pts
-			(xy 152.4 49.53) (xy 152.4 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "253bc204-18c1-4ac5-91aa-cccbbb41d4a1")
 	)
 	(wire
 		(pts
@@ -4508,13 +4808,23 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 116.84) (xy 111.76 116.84)
+			(xy 73.66 116.84) (xy 101.6 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3a8cc487-0a5f-4a08-a4ff-c10e2071c2ae")
+	)
+	(wire
+		(pts
+			(xy 96.52 130.81) (xy 101.6 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b74ec84-79d1-426e-8ae8-c4f4f5becc41")
 	)
 	(wire
 		(pts
@@ -4555,6 +4865,16 @@
 			(type default)
 		)
 		(uuid "3e80c941-a45f-400a-9c88-0dec58ac60ed")
+	)
+	(wire
+		(pts
+			(xy 88.9 130.81) (xy 60.96 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fb84e4d-dc02-440d-9f90-97981baac66d")
 	)
 	(wire
 		(pts
@@ -4648,7 +4968,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 139.7) (xy 189.23 139.7)
+			(xy 152.4 137.16) (xy 161.29 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4668,7 +4988,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 139.7) (xy 180.34 139.7)
+			(xy 148.59 137.16) (xy 152.4 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4698,7 +5018,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 58.42) (xy 132.08 58.42)
+			(xy 127 58.42) (xy 132.08 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4778,6 +5098,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 133.35) (xy 148.59 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68c82115-8334-4519-a814-8256a132bbf4")
+	)
+	(wire
+		(pts
 			(xy 218.44 107.95) (xy 227.33 107.95)
 		)
 		(stroke
@@ -4798,7 +5128,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 151.13) (xy 212.09 153.67)
+			(xy 184.15 148.59) (xy 184.15 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4838,7 +5168,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 139.7) (xy 180.34 144.78)
+			(xy 152.4 137.16) (xy 152.4 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4848,7 +5178,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 43.18) (xy 111.76 43.18)
+			(xy 106.68 43.18) (xy 111.76 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4958,7 +5288,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 139.7) (xy 215.9 139.7)
+			(xy 184.15 137.16) (xy 187.96 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4968,7 +5298,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 134.62) (xy 252.73 134.62)
+			(xy 243.84 134.62) (xy 262.89 134.62)
 		)
 		(stroke
 			(width 0)
@@ -4998,26 +5328,6 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 137.16) (xy 176.53 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88021b2f-ac1c-4a91-8d77-693453780e6f")
-	)
-	(wire
-		(pts
-			(xy 73.66 116.84) (xy 102.87 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89bae323-af22-41b1-8b61-0173adba8925")
-	)
-	(wire
-		(pts
 			(xy 109.22 172.72) (xy 109.22 173.99)
 		)
 		(stroke
@@ -5038,17 +5348,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 179.07) (xy 48.26 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ae2784f-ca69-4607-9f20-d9054a027842")
-	)
-	(wire
-		(pts
-			(xy 231.14 132.08) (xy 262.89 132.08)
+			(xy 247.65 132.08) (xy 262.89 132.08)
 		)
 		(stroke
 			(width 0)
@@ -5125,16 +5425,6 @@
 			(type default)
 		)
 		(uuid "9412beea-516e-4ec7-a6d2-8af1e60f791c")
-	)
-	(wire
-		(pts
-			(xy 102.87 76.2) (xy 102.87 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "963d4ef1-3ffb-40fa-9926-50ee0f09e27a")
 	)
 	(wire
 		(pts
@@ -5218,26 +5508,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 88.9) (xy 102.87 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a99ef2ee-7fcc-4a79-9070-e195bfb762f3")
-	)
-	(wire
-		(pts
-			(xy 215.9 135.89) (xy 215.9 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9f61a69-5f5a-479c-bee2-c81db0fc2981")
-	)
-	(wire
-		(pts
 			(xy 157.48 40.64) (xy 160.02 40.64)
 		)
 		(stroke
@@ -5278,13 +5548,13 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 76.2) (xy 102.87 76.2)
+			(xy 60.96 130.81) (xy 60.96 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b16bbe85-9302-489f-ae70-aa236dedf3c0")
+		(uuid "b1281f5e-bf2b-4c08-93ea-2005d44e63be")
 	)
 	(wire
 		(pts
@@ -5308,7 +5578,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 49.53) (xy 132.08 49.53)
+			(xy 118.11 50.8) (xy 132.08 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5378,7 +5648,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 139.7) (xy 212.09 139.7)
+			(xy 181.61 137.16) (xy 184.15 137.16)
 		)
 		(stroke
 			(width 0)
@@ -5428,7 +5698,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 123.19) (xy 71.12 129.54)
+			(xy 71.12 123.19) (xy 71.12 139.7)
 		)
 		(stroke
 			(width 0)
@@ -5488,7 +5758,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 139.7) (xy 191.77 139.7)
+			(xy 161.29 137.16) (xy 163.83 137.16)
 		)
 		(stroke
 			(width 0)
@@ -5528,7 +5798,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 152.4) (xy 189.23 153.67)
+			(xy 161.29 149.86) (xy 161.29 151.13)
 		)
 		(stroke
 			(width 0)
@@ -5598,13 +5868,23 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 139.7) (xy 189.23 144.78)
+			(xy 161.29 137.16) (xy 161.29 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "de94df43-6a01-4359-a631-2d50e3bcc190")
+	)
+	(wire
+		(pts
+			(xy 101.6 130.81) (xy 101.6 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4e3aad0-b95f-4087-a9c1-c69a51703075")
 	)
 	(wire
 		(pts
@@ -5658,13 +5938,13 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 49.53) (xy 132.08 50.8)
+			(xy 101.6 116.84) (xy 111.76 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f7c5e528-632e-43ee-b3b7-836d69882182")
+		(uuid "f7c69624-1d57-4a30-8fc6-caeccab4ce28")
 	)
 	(wire
 		(pts
@@ -5678,7 +5958,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 147.32) (xy 200.66 151.13)
+			(xy 172.72 144.78) (xy 172.72 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5698,7 +5978,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 139.7) (xy 212.09 143.51)
+			(xy 184.15 137.16) (xy 184.15 140.97)
 		)
 		(stroke
 			(width 0)
@@ -5810,7 +6090,7 @@
 	)
 	(global_label "12V_UNPROTECTED"
 		(shape input)
-		(at 251.46 134.62 180)
+		(at 243.84 134.62 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5820,7 +6100,7 @@
 		)
 		(uuid "1b7988c1-16b3-4fbe-8484-9e87c443b41e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 235.1097 134.62 0)
+			(at 227.4897 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5834,7 +6114,7 @@
 	)
 	(global_label "BELOW_HV_LIMIT"
 		(shape input)
-		(at 118.11 49.53 180)
+		(at 118.11 50.8 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5844,7 +6124,7 @@
 		)
 		(uuid "2017302d-e4ed-4f19-be1d-c432bf391617")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 103.7597 49.53 0)
+			(at 103.7597 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5906,7 +6186,7 @@
 	)
 	(global_label "HV-"
 		(shape input)
-		(at 110.49 43.18 180)
+		(at 106.68 43.18 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5916,7 +6196,7 @@
 		)
 		(uuid "4363776d-1e32-42cd-a6d6-b6ffaaebcf2e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 104.9969 43.18 0)
+			(at 101.1869 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5954,7 +6234,7 @@
 	)
 	(global_label "BELOW_HV_LV"
 		(shape input)
-		(at 161.29 49.53 0)
+		(at 161.29 50.8 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5964,7 +6244,7 @@
 		)
 		(uuid "5e54bcb0-581a-4751-a376-403c570bb685")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 173.6402 49.53 0)
+			(at 173.6402 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6026,7 +6306,7 @@
 	)
 	(global_label "HV-"
 		(shape input)
-		(at 71.12 129.54 270)
+		(at 71.12 139.7 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6036,7 +6316,7 @@
 		)
 		(uuid "75c8f3e3-c9a1-45eb-83f7-dfd6e2c89208")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.12 135.0331 90)
+			(at 71.12 145.1931 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6290,7 +6570,7 @@
 	)
 	(global_label "HV-"
 		(shape input)
-		(at 119.38 58.42 180)
+		(at 127 58.42 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6300,7 +6580,7 @@
 		)
 		(uuid "c50cc915-8b3d-40b7-a65c-3e8d8142f341")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.8869 58.42 0)
+			(at 121.5069 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6361,8 +6641,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:Si2319CDS")
+		(at 242.57 81.28 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05975938-4ef9-41ac-aeee-0b1da7288e72")
+		(property "Reference" "Q4"
+			(at 248.92 82.5501 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Si2319CDS"
+			(at 248.92 80.0101 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 247.65 79.375 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/66709/si2319cd.pdf"
+			(at 247.65 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-4.4A Id, -40V Vds, P-Channel MOSFET, SOT-23"
+			(at 242.57 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "df79951d-908a-42f1-96cf-9bff870580f2")
+		)
+		(pin "1"
+			(uuid "aff536a1-0734-48f9-b304-c00dd3e486fc")
+		)
+		(pin "3"
+			(uuid "6056ab89-4a40-410a-9c22-87f9a442ac44")
+		)
+		(instances
+			(project "TSAL_HV_PCB"
+				(path "/18409c5c-6e39-4d11-b816-194be8664954"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 180.34 153.67 0)
+		(at 152.4 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6372,8 +6740,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "084d3e45-f2b1-41fd-ab90-aa913458422a")
-		(property "Reference" "#PWR017"
-			(at 180.34 160.02 0)
+		(property "Reference" "#PWR02"
+			(at 152.4 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6384,7 +6752,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 180.34 158.75 0)
+			(at 152.4 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6394,7 +6762,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 180.34 153.67 0)
+			(at 152.4 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6405,7 +6773,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 153.67 0)
+			(at 152.4 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6416,7 +6784,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 180.34 153.67 0)
+			(at 152.4 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6432,7 +6800,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR017")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -6450,7 +6818,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "096c6cf0-ca88-4ac3-ae28-655990a08266")
-		(property "Reference" "R16"
+		(property "Reference" "R10"
 			(at 73.66 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6472,7 +6840,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 69.342 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -6514,7 +6882,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R16")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -6614,7 +6982,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0de60aaf-cc97-411a-88a3-491866f43599")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR04"
 			(at 156.21 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6675,7 +7043,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR05")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -6715,7 +7083,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 21.082 55.88 90)
 			(hide yes)
 			(show_name no)
@@ -6758,6 +7126,91 @@
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAS20")
+		(at 54.61 97.79 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1180f096-48e5-4da5-bb8d-408be22eca27")
+		(property "Reference" "D1"
+			(at 57.15 96.5199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAS116"
+			(at 57.15 99.0599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 50.165 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/Ds12004.pdf"
+			(at 54.61 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "200V, 0.4A, High-speed Switching Diode, SOT-23"
+			(at 54.61 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c38ce941-b103-45d2-97e7-eca57e806e5e")
+		)
+		(pin "2"
+			(uuid "62cdb0d7-534f-4be5-aee2-9e48b9897c37")
+		)
+		(pin "3"
+			(uuid "61444f6c-eab2-4c91-8577-61a671f4f02f")
+		)
+		(instances
+			(project "TSAL_HV_PCB"
+				(path "/18409c5c-6e39-4d11-b816-194be8664954"
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -6850,7 +7303,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "170e8ce4-2932-477b-923d-7a2af14603d4")
-		(property "Reference" "R14"
+		(property "Reference" "R23"
 			(at 259.08 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6872,7 +7325,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 258.318 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -6914,7 +7367,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R14")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -6931,7 +7384,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18ce86b4-6e63-407f-aca1-e6af60dfa272")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR014"
 			(at 227.33 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -6991,7 +7444,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR02")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -7031,7 +7484,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 21.082 82.55 90)
 			(hide yes)
 			(show_name no)
@@ -7074,6 +7527,94 @@
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:Si2319CDS")
+		(at 241.3 30.48 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ceb09ea-394d-46e2-89ec-396a83d22daa")
+		(property "Reference" "Q3"
+			(at 247.65 31.7501 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Si2319CDS"
+			(at 247.65 29.2101 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 246.38 28.575 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/66709/si2319cd.pdf"
+			(at 246.38 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-4.4A Id, -40V Vds, P-Channel MOSFET, SOT-23"
+			(at 241.3 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "37d2149d-071c-4564-9ed0-dc3b6b71ffa9")
+		)
+		(pin "2"
+			(uuid "0ef0a76b-c6d2-4663-83c4-957197448bf9")
+		)
+		(pin "1"
+			(uuid "69a9af4b-950d-4330-8b43-97797914c080")
+		)
+		(instances
+			(project "TSAL_HV_PCB"
+				(path "/18409c5c-6e39-4d11-b816-194be8664954"
+					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -7184,7 +7725,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "26df3318-22ac-4592-9cea-9667f3be3b26")
-		(property "Reference" "R22"
+		(property "Reference" "R17"
 			(at 228.6 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7206,7 +7747,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 227.838 36.83 90)
 			(hide yes)
 			(show_name no)
@@ -7248,7 +7789,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R22")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -7266,7 +7807,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a4b5fa6-5ed9-4969-85aa-8c4f5b73c247")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR012"
 			(at 226.06 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -7326,7 +7867,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR018")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -7429,7 +7970,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2f7f4b3c-ec21-4d86-a594-04e7f8778b5d")
-		(property "Reference" "R23"
+		(property "Reference" "R20"
 			(at 246.38 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7451,7 +7992,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 245.618 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -7493,7 +8034,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R23")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -7512,7 +8053,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "330c7651-b747-42e8-b09f-d2f2e49ed7d0")
-		(property "Reference" "U5"
+		(property "Reference" "U1"
 			(at 80.01 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7590,7 +8131,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "U5")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -7609,7 +8150,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33d297c5-c96c-493b-81ad-5d608ae96539")
-		(property "Reference" "C9"
+		(property "Reference" "C5"
 			(at 119.38 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7671,7 +8212,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "C9")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -7688,7 +8229,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3405296b-4602-48ea-98d8-153872096eef")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR021"
 			(at 255.27 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7748,7 +8289,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR022")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -7766,7 +8307,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d3a4c54-cfd4-429d-a5a9-e2688ed1c8ed")
-		(property "Reference" "R20"
+		(property "Reference" "R14"
 			(at 219.71 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7788,7 +8329,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 218.948 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -7830,7 +8371,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R20")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -7848,7 +8389,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d3e25be-3a1a-4554-bc05-d884249fc8b5")
-		(property "Reference" "R19"
+		(property "Reference" "R12"
 			(at 212.09 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7868,7 +8409,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 212.09 48.768 90)
 			(hide yes)
 			(show_name no)
@@ -7910,7 +8451,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R19")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -7950,7 +8491,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 21.082 114.3 90)
 			(hide yes)
 			(show_name no)
@@ -8011,7 +8552,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3fd6587e-a93f-4b23-bcb8-256f1197b510")
-		(property "Reference" "C8"
+		(property "Reference" "C4"
 			(at 119.38 16.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8031,7 +8572,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 123.19 25.0952 0)
 			(hide yes)
 			(show_name no)
@@ -8073,7 +8614,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "C8")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -8168,7 +8709,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 215.9 135.89 0)
+		(at 148.59 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8178,8 +8719,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42df28af-8d50-4e50-b6d5-cd389bbd2a45")
-		(property "Reference" "#PWR010"
-			(at 215.9 139.7 0)
+		(property "Reference" "#PWR01"
+			(at 148.59 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8190,7 +8731,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 215.9 130.81 0)
+			(at 148.59 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8200,7 +8741,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.9 135.89 0)
+			(at 148.59 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8211,7 +8752,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 135.89 0)
+			(at 148.59 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8222,7 +8763,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 215.9 135.89 0)
+			(at 148.59 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8238,7 +8779,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR010")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -8256,7 +8797,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47068fcc-b571-4f50-8b38-5f7b636d1368")
-		(property "Reference" "R15"
+		(property "Reference" "R25"
 			(at 265.43 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8266,7 +8807,7 @@
 				)
 			)
 		)
-		(property "Value" "3k3"
+		(property "Value" "1k"
 			(at 265.43 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8276,7 +8817,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 265.43 89.662 90)
 			(hide yes)
 			(show_name no)
@@ -8318,95 +8859,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:2N7002")
-		(at 242.57 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4adafcc1-75d7-490a-b270-677cfe6022f1")
-		(property "Reference" "Q2"
-			(at 248.92 80.0099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2N7002"
-			(at 248.92 82.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 247.65 83.185 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
-			(at 247.65 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
-			(at 242.57 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "03cd3900-0750-4e0e-b29c-2360b9073325")
-		)
-		(pin "3"
-			(uuid "5b2096f7-ed5f-4078-b278-dc40306d2e56")
-		)
-		(pin "1"
-			(uuid "1664dbff-753b-48f8-bdb5-46bea2a4eaac")
-		)
-		(instances
-			(project "TSAL_HV_PCB"
-				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "Q2")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -8424,7 +8877,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f3b509d-0ea5-4b2c-a098-56ae1f96eb9d")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR016"
 			(at 243.84 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -8484,95 +8937,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:2N7002")
-		(at 241.3 30.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "66aec328-edae-4e27-ac3a-8744bd56a9b8")
-		(property "Reference" "Q4"
-			(at 247.65 29.2099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2N7002"
-			(at 247.65 31.7499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 246.38 32.385 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
-			(at 246.38 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
-			(at 241.3 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "01430ffb-7f2f-48e2-b0fe-ab71b4d753a4")
-		)
-		(pin "3"
-			(uuid "02766c17-1354-44e6-8444-f95ef1476a1f")
-		)
-		(pin "1"
-			(uuid "dbd22017-e45a-4fbb-a1af-27070dfbeb48")
-		)
-		(instances
-			(project "TSAL_HV_PCB"
-				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "Q4")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -8612,7 +8977,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 21.082 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -8672,7 +9037,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6914cd18-dae8-41c6-b914-cc5dd9570721")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR022"
 			(at 256.54 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8732,7 +9097,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR014")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -8750,7 +9115,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6ba66080-e5b6-4958-b033-0c25d0ce0e9e")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR08"
 			(at 177.8 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8810,7 +9175,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR03")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -8978,7 +9343,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7294b4c2-0d89-4199-b886-904133101f41")
-		(property "Reference" "Q1"
+		(property "Reference" "Q2"
 			(at 231.14 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9048,7 +9413,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "Q1")
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -9066,7 +9431,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72fb2b8e-944e-4f43-ac62-92b870df2259")
-		(property "Reference" "R9"
+		(property "Reference" "R13"
 			(at 213.36 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9086,7 +9451,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 213.36 99.568 90)
 			(hide yes)
 			(show_name no)
@@ -9128,7 +9493,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R9")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -9146,7 +9511,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "785bdb35-e670-4d75-bdf6-c8156175026d")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR07"
 			(at 182.88 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9207,7 +9572,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR06")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -9215,7 +9580,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 212.09 147.32 0)
+		(at 184.15 144.78 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -9225,8 +9590,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a521980-a438-4395-9f6b-96d5f753d622")
-		(property "Reference" "C4"
-			(at 218.186 146.05 0)
+		(property "Reference" "C10"
+			(at 190.246 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9237,7 +9602,7 @@
 			)
 		)
 		(property "Value" "10 uF"
-			(at 220.472 148.59 0)
+			(at 192.532 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9247,8 +9612,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 213.0552 143.51 0)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 185.1152 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9259,7 +9624,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 147.32 0)
+			(at 184.15 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9270,7 +9635,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 212.09 147.32 0)
+			(at 184.15 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9289,7 +9654,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "C4")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -9307,7 +9672,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c71cae0-8b49-4932-91ba-12fe10869364")
-		(property "Reference" "R10"
+		(property "Reference" "R15"
 			(at 220.98 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9329,7 +9694,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 220.218 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -9371,7 +9736,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R10")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -9411,7 +9776,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 21.082 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -9471,7 +9836,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "869b4690-765a-4054-b064-f5fc515268d8")
-		(property "Reference" "R25"
+		(property "Reference" "R24"
 			(at 264.16 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9481,7 +9846,7 @@
 				)
 			)
 		)
-		(property "Value" "3k3"
+		(property "Value" "1k"
 			(at 264.16 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9491,7 +9856,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 264.16 38.862 90)
 			(hide yes)
 			(show_name no)
@@ -9533,7 +9898,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R25")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -9541,8 +9906,7 @@
 	)
 	(symbol
 		(lib_id "yfs:TPS7B88-Q1")
-		(at 207.01 137.16 0)
-		(mirror y)
+		(at 166.37 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9551,8 +9915,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c0d0ce4-79b9-49f0-84a9-ccaf4083db0e")
-		(property "Reference" "U2"
-			(at 200.66 132.08 0)
+		(property "Reference" "U4"
+			(at 172.72 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9561,8 +9925,8 @@
 				)
 			)
 		)
-		(property "Value" "TPS7B88"
-			(at 200.66 134.62 0)
+		(property "Value" "TPS7B8850QKVURQ1"
+			(at 172.72 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9572,7 +9936,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 207.01 125.222 0)
+			(at 166.37 122.682 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9583,7 +9947,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7b88-q1.pdf"
-			(at 205.486 120.904 0)
+			(at 167.894 118.364 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9594,7 +9958,7 @@
 			)
 		)
 		(property "Description" "500-mA, 40-V, Low-Dropout Regulator"
-			(at 207.01 117.856 0)
+			(at 166.37 115.316 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9616,7 +9980,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "U2")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -9634,7 +9998,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "917d46ed-53e9-499b-8b87-78e628d96317")
-		(property "Reference" "R21"
+		(property "Reference" "R16"
 			(at 228.6 24.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9656,7 +10020,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 227.838 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -9698,7 +10062,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R21")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -9716,7 +10080,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92ae181a-eee6-4b8e-b86c-00c037b06a24")
-		(property "Reference" "U1"
+		(property "Reference" "U2"
 			(at 120.65 143.5099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9791,7 +10155,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "U1")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -9809,7 +10173,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9593bedf-5be7-4307-971e-d02cbde2e74e")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR017"
 			(at 243.84 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9869,7 +10233,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR021")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -9909,7 +10273,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 21.082 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -9989,7 +10353,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "Fuse:Fuse_0805_2012Metric"
 			(at 175.26 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -10040,7 +10404,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 102.87 85.09 0)
+		(at 92.71 130.81 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10050,30 +10414,28 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9fbf9fb7-a958-4ce6-a278-64687ba0ddb2")
-		(property "Reference" "R18"
-			(at 105.41 83.8199 0)
+		(property "Reference" "R11"
+			(at 92.71 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "7M5"
-			(at 105.41 86.3599 0)
+		(property "Value" "12M"
+			(at 92.71 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
-			(at 101.092 85.09 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 92.71 132.588 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10084,7 +10446,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 85.09 0)
+			(at 92.71 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10095,7 +10457,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 102.87 85.09 0)
+			(at 92.71 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10114,7 +10476,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R18")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -10131,7 +10493,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1abce7b-4aad-44ec-a1a9-7a28d15fd8e3")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR011"
 			(at 193.04 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10191,7 +10553,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR09")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -10209,7 +10571,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a2b883c6-931e-4ce0-a1dd-3e72b3eaad86")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR015"
 			(at 227.33 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -10269,7 +10631,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR01")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -10287,7 +10649,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9d8a7bc-fdf6-459b-a6bb-081bd6ea9fc8")
-		(property "Reference" "C7"
+		(property "Reference" "C8"
 			(at 166.37 16.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10307,7 +10669,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 162.56 25.0952 0)
 			(hide yes)
 			(show_name no)
@@ -10349,7 +10711,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "C7")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -10357,7 +10719,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 151.13 0)
+		(at 172.72 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10367,8 +10729,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9e1943b-f345-40b8-a27c-bff713cfa07f")
-		(property "Reference" "#PWR011"
-			(at 200.66 157.48 0)
+		(property "Reference" "#PWR06"
+			(at 172.72 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10379,7 +10741,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 156.21 0)
+			(at 172.72 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10389,7 +10751,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 151.13 0)
+			(at 172.72 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10400,7 +10762,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 151.13 0)
+			(at 172.72 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10411,7 +10773,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 200.66 151.13 0)
+			(at 172.72 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10427,7 +10789,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR011")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -10445,7 +10807,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae616276-6537-4d9e-95b8-c22442b678b8")
-		(property "Reference" "R24"
+		(property "Reference" "R22"
 			(at 257.81 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10467,7 +10829,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 257.048 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -10509,7 +10871,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R24")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -10527,7 +10889,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "afe4fdab-fd5d-40a5-a316-a4cea79955fc")
-		(property "Reference" "Q3"
+		(property "Reference" "Q1"
 			(at 229.87 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10597,7 +10959,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "Q3")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -10760,7 +11122,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 189.23 153.67 0)
+		(at 161.29 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10770,8 +11132,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b262f3a9-f7e0-4f1c-bfa9-7ce8bc2c8e95")
-		(property "Reference" "#PWR016"
-			(at 189.23 160.02 0)
+		(property "Reference" "#PWR05"
+			(at 161.29 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10782,7 +11144,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 189.23 158.75 0)
+			(at 161.29 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10792,7 +11154,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 153.67 0)
+			(at 161.29 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10803,7 +11165,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 153.67 0)
+			(at 161.29 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10814,7 +11176,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 189.23 153.67 0)
+			(at 161.29 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10830,7 +11192,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR016")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -10848,7 +11210,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b289c291-532f-4dc3-8430-68736a493a3d")
-		(property "Reference" "D6"
+		(property "Reference" "D2"
 			(at 180.34 105.4099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10912,7 +11274,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "D6")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -10930,7 +11292,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bee7114a-5f8f-4698-bfb9-ea92c1e3d06f")
-		(property "Reference" "R12"
+		(property "Reference" "R18"
 			(at 229.87 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10952,7 +11314,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 229.108 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -10994,7 +11356,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R12")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -11012,7 +11374,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c59f56ee-4ec2-4cb0-8aec-4d73b74b76b9")
-		(property "Reference" "D5"
+		(property "Reference" "D3"
 			(at 185.7375 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11074,7 +11436,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "D5")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -11082,7 +11444,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 231.14 132.08 0)
+		(at 247.65 132.08 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11091,8 +11453,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c68c923b-1142-4bd1-9b66-06cf36c4a399")
-		(property "Reference" "#PWR08"
-			(at 231.14 138.43 0)
+		(property "Reference" "#PWR020"
+			(at 241.3 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11103,7 +11465,8 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 227.584 133.604 0)
+			(at 246.126 128.524 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11113,7 +11476,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 231.14 132.08 0)
+			(at 247.65 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11124,7 +11487,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 132.08 0)
+			(at 247.65 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11135,7 +11498,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 231.14 132.08 0)
+			(at 247.65 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11151,7 +11514,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR08")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -11191,7 +11554,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 21.082 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -11241,7 +11604,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 189.23 148.59 0)
+		(at 161.29 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11251,8 +11614,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf2d87da-0ad3-4852-a4e3-8933a3e3d4f7")
-		(property "Reference" "C11"
-			(at 193.04 147.3199 0)
+		(property "Reference" "C7"
+			(at 165.1 144.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11263,7 +11626,7 @@
 			)
 		)
 		(property "Value" "10 uF"
-			(at 193.04 149.8599 0)
+			(at 165.1 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11273,8 +11636,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 190.1952 152.4 0)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 162.2552 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11285,7 +11648,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 148.59 0)
+			(at 161.29 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11296,7 +11659,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 189.23 148.59 0)
+			(at 161.29 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11315,7 +11678,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "C11")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -11333,7 +11696,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d93dccf4-6bdf-48d0-a439-d05ad16dfeb3")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR03"
 			(at 154.94 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -11393,7 +11756,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR07")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -11411,7 +11774,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d95f17e3-f4f5-4f8f-a332-28ef406d6aa6")
-		(property "Reference" "R17"
+		(property "Reference" "R9"
 			(at 64.77 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11431,7 +11794,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 64.77 75.438 90)
 			(hide yes)
 			(show_name no)
@@ -11473,7 +11836,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R17")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -11490,7 +11853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "db7ca907-9b3e-492d-a8bc-4bedab9a2797")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR013"
 			(at 226.06 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -11550,7 +11913,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR019")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -11567,7 +11930,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dcabdb51-8c1e-4445-8bad-15240677f0f3")
-		(property "Reference" "C13"
+		(property "Reference" "C3"
 			(at 103.378 187.706 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11631,7 +11994,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "C13")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -11669,7 +12032,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 45.72 107.188 90)
 			(hide yes)
 			(show_name no)
@@ -11729,7 +12092,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e0e87e27-b016-4931-906b-e51f19213025")
-		(property "Reference" "C6"
+		(property "Reference" "C9"
 			(at 166.37 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11791,7 +12154,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "C6")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -11809,7 +12172,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1608261-0bc3-425d-abd6-bddcbadb58d6")
-		(property "Reference" "C12"
+		(property "Reference" "C2"
 			(at 90.17 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11873,7 +12236,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "C12")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -11891,7 +12254,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e214d206-4b24-4a64-a44b-c794c4e5a67b")
-		(property "Reference" "D3"
+		(property "Reference" "D5"
 			(at 260.35 106.9974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11966,7 +12329,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "D3")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -11974,7 +12337,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 180.34 148.59 0)
+		(at 152.4 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11983,8 +12346,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e27c9586-42c5-4ef9-bd59-6ee168849132")
-		(property "Reference" "C2"
-			(at 182.88 146.304 0)
+		(property "Reference" "C6"
+			(at 154.94 143.764 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11995,7 +12358,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 182.88 148.844 0)
+			(at 154.94 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12005,8 +12368,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 181.3052 152.4 0)
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
+			(at 153.3652 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12017,7 +12380,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 148.59 0)
+			(at 152.4 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12028,7 +12391,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 180.34 148.59 0)
+			(at 152.4 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12047,7 +12410,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "C2")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -12065,7 +12428,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2841372-c2d1-495b-9da8-8b8c2b4de7ae")
-		(property "Reference" "R13"
+		(property "Reference" "R21"
 			(at 247.65 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12087,7 +12450,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 246.888 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -12129,7 +12492,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R13")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -12147,7 +12510,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e31dc1a9-9e54-46b5-8de8-70674a6a5fe2")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR019"
 			(at 245.11 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -12207,7 +12570,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR013")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -12224,7 +12587,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4d0140e-9b2d-40e9-9b12-2473a1cb5b2f")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR018"
 			(at 245.11 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -12284,7 +12647,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR04")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -12302,7 +12665,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eeb51552-c10a-4b83-999c-5ac68743d9b1")
-		(property "Reference" "R11"
+		(property "Reference" "R19"
 			(at 229.87 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12324,7 +12687,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 229.108 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -12366,7 +12729,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "R11")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -12448,110 +12811,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 256.54 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f49854cc-d9ae-46bd-bac3-f9996768f4ab")
-		(property "Reference" "D1"
-			(at 256.54 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D"
-			(at 256.54 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
-			(at 256.54 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 256.54 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 256.54 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 256.54 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 256.54 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "306a3dc4-db8d-4014-a4a6-0b01ba36f699")
-		)
-		(pin "2"
-			(uuid "4beb63bf-219c-46fb-b77e-5da2c86087ab")
-		)
-		(instances
-			(project "TSAL_HV_PCB"
-				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
-		(at 176.53 137.16 0)
+		(at 187.96 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12561,8 +12822,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f61c5fc6-5ba5-4bea-966c-b7422eedd4a4")
-		(property "Reference" "#PWR012"
-			(at 176.53 140.97 0)
+		(property "Reference" "#PWR010"
+			(at 187.96 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12573,7 +12834,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 176.53 132.08 0)
+			(at 187.96 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12583,7 +12844,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 137.16 0)
+			(at 187.96 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12594,7 +12855,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 137.16 0)
+			(at 187.96 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12605,7 +12866,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 176.53 137.16 0)
+			(at 187.96 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12621,112 +12882,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 54.61 97.79 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fa5ed9b0-c3be-4d4e-bfec-5b911e6ac948")
-		(property "Reference" "D2"
-			(at -86.36 68.5799 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BAS116"
-			(at -86.36 71.1199 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
-			(at 54.61 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 54.61 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 54.61 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 54.61 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "35b0502f-5a2e-47d4-b64b-85c7cd090481")
-		)
-		(pin "2"
-			(uuid "2d85caf3-d427-4ec9-aaeb-4e592aa35dba")
-		)
-		(instances
-			(project "TSAL_HV_PCB"
-				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "D2")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -12734,7 +12890,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 212.09 153.67 0)
+		(at 184.15 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12744,8 +12900,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fdb67e83-81c7-4067-adbd-c05ac97e2e85")
-		(property "Reference" "#PWR015"
-			(at 212.09 160.02 0)
+		(property "Reference" "#PWR09"
+			(at 184.15 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12756,7 +12912,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 212.09 158.75 0)
+			(at 184.15 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12766,7 +12922,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 153.67 0)
+			(at 184.15 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12777,7 +12933,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 153.67 0)
+			(at 184.15 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12788,7 +12944,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 212.09 153.67 0)
+			(at 184.15 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12804,7 +12960,7 @@
 		(instances
 			(project "TSAL_HV_PCB"
 				(path "/18409c5c-6e39-4d11-b816-194be8664954"
-					(reference "#PWR015")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)

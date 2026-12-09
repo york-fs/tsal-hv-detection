@@ -1,0 +1,9 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+  id-token: write
+  pages: write
+jobs:
+  ci:
+    uses: york-fs/monorepo/.github/workflows/kicad.yml@0ec25704521fe9fb3c125806ec2ca91a5d928c76

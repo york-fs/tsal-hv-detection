@@ -14,6 +14,6 @@ A recursive clone must be used to download the `kicad-library` repository:
 
     git clone --recursive https://github.com/york-fs/tsal-hv-detection.git
 
-<img width="1920" height="1080" alt="TSAL_HV" src="https://github.com/user-attachments/assets/f0437d08-d7fa-4fc5-82d6-030e6278b5c3" />
+<img width="1920" height="1080" alt="TSAL_HV" src="https://york-fs.github.io/tsal-hv-detection/render.jpg" />
 
 
